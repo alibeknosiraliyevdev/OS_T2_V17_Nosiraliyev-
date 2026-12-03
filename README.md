@@ -1,4 +1,4 @@
-# OS_T2_V17_Baxtiyorov — 2-topshiriq, 17-variant
+# OS_T2_V17_Nosiraliyev — 2-topshiriq, 17-variant
 
 Ko'phadlar dinamik koeffitsiyentlar massivida saqlanadi; qo'shish va ko'paytirish funksiyalari.
 
